@@ -16,7 +16,7 @@
 
 ### 🧑‍💻 About Me
 
-I'm a **Business Computing** student based in Germany, passionate about shaping the future of **cybersecurity** and **software development**. I constantly try to improve, I'm very flexible with time zone communications, and I love turning ideas into seamless user experiences.
+I'm a **Business Computing** student based in Germany, passionate about shaping the future of **Cloud Computing** and **software development**. I constantly try to improve, I'm very flexible with time zone communications, and I love turning ideas into seamless user experiences.
 
 - 🛰️ Currently building an application for on-board sales tracking and management
 - 🔐 Diving deeper into pentesting and offensive security through hands-on write-ups
