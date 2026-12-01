@@ -3,7 +3,7 @@
   <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Jersey+25&size=40&duration=4000&pause=100&color=ACCAF7&width=600&lines=Hi+there+%F0%9F%91%8B;I'm+Omar;Ben+Haj+Said" alt="Typing SVG" /></a>
 </p>
 <h3 align="center">Transforming Concepts into Seamless User Experiences</h3>
-<p align="center">🎓 Business Computing Student based in Germany 🇩🇪 | Passionate about shaping the future of Cybersecurity & Software Development</p>
+<p align="center">🎓 Business Computing Student based in Germany 🇩🇪 | Passionate about shaping the future of Cloud Computing & Software Development</p>
 
 <p align="center">
   <a href="https://omarbenhajsaid.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"></a>
